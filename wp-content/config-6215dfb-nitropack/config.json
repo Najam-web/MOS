@@ -1,0 +1,39 @@
+{
+    "www.matterofspace.in": {
+        "siteId": "uNiaGkiPydUnLAJaSKLqCXLQDNYQUJLg",
+        "siteSecret": "tqIHGPh9P57w0xhIFBXfRBMRFbRZWCFfTefOs473DQzTOMdSuFCdyTlVqCxxGY59",
+        "blogId": 1,
+        "compression": false,
+        "webhookToken": "ac846c067e226eb57dcf520b8515f99a",
+        "home_url": "https:\/\/www.matterofspace.in",
+        "admin_url": "https:\/\/www.matterofspace.in\/wp-admin\/",
+        "hosting": "unknown",
+        "alwaysBuffer": true,
+        "isEzoicActive": false,
+        "isApoActive": false,
+        "isNginxHelperActive": false,
+        "isLateIntegrationInitRequired": false,
+        "isDlmActive": false,
+        "isWoocommerceCacheHandlerActive": false,
+        "isWoocommerceActive": false,
+        "isAeliaCurrencySwitcherActive": false,
+        "isGeoTargetingWPActive": false,
+        "dlm_downloading_url": null,
+        "dlm_download_endpoint": null,
+        "pluginVersion": "1.19.0",
+        "options_cache": {
+            "cache_handler_cache_handler": false,
+            "woocommerce_default_customer_address": false,
+            "ajaxShortcodes": {
+                "enabled": false,
+                "shortcodes": []
+            },
+            "wc_aelia_currency_switcher": {
+                "ipgeolocation_enabled": null
+            }
+        },
+        "additional_domains": [],
+        "minimumLogLevel": null
+    },
+    "config_path": "24b0079c5a65272eaac501ee2a7e4b42"
+}

@@ -1,0 +1,108 @@
+[12-Jan-2025 10:57:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[16-Jan-2025 18:49:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[28-Jan-2025 18:44:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[09-Feb-2025 08:54:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[26-Mar-2025 08:37:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[04-Jun-2025 08:16:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[08-Jun-2025 19:04:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[13-Jul-2025 18:36:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[29-Sep-2025 23:57:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[18-Oct-2025 08:57:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[24-Oct-2025 18:32:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[26-Oct-2025 00:09:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[26-Oct-2025 16:00:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[27-Oct-2025 06:18:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[27-Oct-2025 10:57:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[29-Oct-2025 11:51:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[05-Nov-2025 09:05:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[07-Nov-2025 14:34:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[25-Nov-2025 04:06:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[25-Dec-2025 09:01:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[25-Dec-2025 18:03:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[11-Feb-2026 19:51:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[13-Mar-2026 23:27:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[25-Mar-2026 12:45:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[22-Apr-2026 05:08:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[04-May-2026 02:57:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69
+[07-May-2026 01:30:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/hello.php on line 69

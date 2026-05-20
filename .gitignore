@@ -1,0 +1,12 @@
+*.zip
+*.sql
+*.wpress
+*.log
+
+node_modules/
+vendor/
+
+wp-content/uploads/
+wp-content/cache/
+wp-content/ai1wm-backups/
+wp-content/backups-dup-lite/

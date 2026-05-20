@@ -1,0 +1,55 @@
+/*
+	pixelwars-core-admin.css
+*/
+
+.pixelwars-core--widget-table {
+	width: 100%;
+}
+
+.pixelwars-core--widget-table-td-left {
+	vertical-align: top;
+}
+
+.pixelwars-core--widget-table label {
+	line-height: 1 !important;
+}
+
+.pixelwars-core--widget-table small {
+	font-size: 11px;
+	color: #666666;
+}
+
+.pixelwars-core-widget-preview-image {
+	display: block;
+	margin-top: 5px;
+    margin-left: auto;
+    margin-right: auto;
+	max-width: 100%;
+}
+
+
+body.post-type-portfolio .editor-post-format select option[value="aside"],
+body.post-type-portfolio .editor-post-format select option[value="chat"],
+body.post-type-portfolio .editor-post-format select option[value="quote"],
+body.post-type-portfolio .editor-post-format select option[value="status"] { 
+    display: none;
+}
+
+
+.pixelwars-core--meta-box select {
+	display: block;
+	width: -moz-available;
+	width: -webkit-fill-available;
+}
+
+.pixelwars-core--meta-box select:hover {
+	color: #2c3338;
+}
+
+.pixelwars-core--meta-box .howto {
+	font-size: 12px;
+	font-style: italic;
+	color: #757575;
+	margin-bottom: 10px;
+}
+

@@ -1,0 +1,25 @@
+/*
+	Help Tab
+*/
+
+.interioz-admin-help-tab--social-media-links a {
+	display: inline-block;
+	color: inherit;
+	background-color: rgba(0, 0, 0, 0.1);
+	text-decoration: none;
+	border-radius: 50%;
+	padding: 5px;
+	margin-left: 0px;
+	margin-right: 10px;
+	transition: all 0.2s ease-out;
+}
+
+.interioz-admin-help-tab--social-media-links a:hover {
+	background-color: rgba(0, 0, 0, 0.2);
+}
+
+.interioz-admin-help-tab--social-media-links a:focus {
+	outline: none;
+	box-shadow: none;
+}
+

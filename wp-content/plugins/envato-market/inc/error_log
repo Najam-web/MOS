@@ -1,0 +1,8 @@
+[22-Apr-2026 05:32:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/envato-market/inc/class-envato-market-github.php:384
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/envato-market/inc/class-envato-market-github.php on line 384
+[04-May-2026 03:33:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/jo0113wb5voj/public_html/wp-content/plugins/envato-market/inc/class-envato-market-github.php:384
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/plugins/envato-market/inc/class-envato-market-github.php on line 384

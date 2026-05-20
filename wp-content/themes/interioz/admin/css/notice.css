@@ -1,0 +1,105 @@
+/*
+	Admin Notice
+*/
+
+.interioz-admin-notice {
+	background-image: linear-gradient(135deg, red, orange, orange, orange, orange, red);
+	text-align: center;
+	border-radius: 24px;
+	padding: 20px;
+	margin-top: 15px !important;
+	margin-bottom: 30px !important;
+	background-image: linear-gradient(135deg, #fdfcfb 0%, #e2d1c3 100%);
+	border: 5px solid #111;
+}
+
+.interioz-admin-notice--title {
+	font-weight: 700 !important;
+	letter-spacing: -2px;
+	font-family: "Arial Black";
+	font-size: 36px !important;
+	margin: 0px !important;
+}
+
+.interioz-admin-notice p {
+	padding: 0px;
+}
+
+.interioz-admin-notice a {
+	color: #734b51;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+	transition: all 0.2s ease-out;
+}
+
+.interioz-admin-notice a:hover {
+    border-bottom: 1px solid;
+}
+
+.interioz-admin-notice a:focus {
+	outline: none;
+	box-shadow: none;
+}
+
+.interioz-admin-notice--column {
+	display: inline-block;
+	vertical-align: text-top;
+	text-align: left;
+	padding-right: 5%;
+	max-width: 265px;
+}
+
+.interioz-admin-notice--column:last-of-type {
+	padding-right: 0px;
+}
+
+.interioz-admin-notice--social-media-links a {
+	display: inline-block;
+	background-color: rgb(255 255 255);
+	text-shadow: none;
+	border-bottom: none;
+	border-radius: 50%;
+	padding: 11px;
+	margin-right: 6px;
+}
+
+.interioz-admin-notice--social-media-links a:hover {
+	background-color: #c08e74;
+	color: #333;
+	border-bottom: none;
+}
+
+a.interioz-admin-notice--button {
+    display: inline-block;
+    color: #000000;
+	background-color: #ffffff;
+    text-shadow: none;
+    /* box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.3); */
+	border-bottom: none;
+    border-radius: 35px;
+    padding: 18px 34px;
+	/* padding-bottom: 10px; */
+    /* padding-left: 22px; */
+    /* padding-right: 22px; */
+	margin-right: 10px;
+}
+
+a.interioz-admin-notice--button:hover {
+	background-color: #3f3f3f;
+    border-bottom: none;
+	color: #fff;
+}
+
+a.interioz-admin-notice--button:focus {
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.5);
+}
+
+a.interioz-admin-notice--button-primary {
+    color: #ffffff;
+	background-color: #c18e74;
+}
+
+a.interioz-admin-notice--button-primary:hover {
+    background-color: #6d5243;
+}
+

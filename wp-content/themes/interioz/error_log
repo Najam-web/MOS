@@ -1,0 +1,60 @@
+[26-Mar-2025 21:13:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php on line 3
+[07-May-2025 03:01:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php on line 3
+[07-May-2025 03:01:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php on line 3
+[07-May-2025 03:02:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php on line 3
+[20-Jul-2025 23:45:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php on line 3
+[20-Jul-2025 23:45:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php on line 3
+[20-Jul-2025 23:46:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php on line 3
+[03-Oct-2025 16:42:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php on line 3
+[03-Oct-2025 16:43:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php on line 3
+[03-Oct-2025 16:43:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php on line 3
+[18-Dec-2025 00:44:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php on line 3
+[18-Dec-2025 00:44:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php on line 3
+[01-Jan-2026 05:18:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php on line 3
+[02-Mar-2026 18:42:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php on line 3
+[16-May-2026 17:43:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/jo0113wb5voj/public_html/wp-content/themes/interioz/index.php on line 3
